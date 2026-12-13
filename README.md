@@ -115,8 +115,9 @@ nanashi = CSProfile(
 <br>
 
 <p align="center">
-  <img width="48%" valign="middle" alt="Illustration" src="https://github.com/user-attachments/assets/423a343c-2318-4b65-876c-9c42c437d010" />
-  <img width="48%" valign="middle" alt="Spotify Recently Played" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=1164472761" />
+  <img width="400" alt="Spotify Code" src="https://github.com/user-attachments/assets/423a343c-2318-4b65-876c-9c42c437d010" />
+  <br><br>
+  <img width="400" alt="Spotify Recently Played" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=1164472761" />
 </p>
 
 </details>
