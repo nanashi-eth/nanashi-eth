@@ -1,16 +1,17 @@
 <p align="center">
-  <img src="https://github.com/nanashi-eth/nanashi-eth/assets/148278933/2c94e4c9-7d7c-4edd-99c9-acd6bc852fab" width="200" /> <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=3000&pause=2000&color=FF6E96&center=true&vCenter=true&random=false&width=435&lines=Software+Developer;Cybersecurity+Enthusiast" />
+  <img src="https://github.com/nanashi-eth/nanashi-eth/assets/148278933/2c94e4c9-7d7c-4edd-99c9-acd6bc852fab" width="200" alt="Nanashi avatar" /><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&duration=3000&pause=2000&color=FF6E96&center=true&vCenter=true&random=false&width=435&lines=Software+Developer;Cybersecurity+Enthusiast" alt="Typing SVG" />
+</p>
 
 <p align="center">
-  <a href="https://twitter.com/nanashi-eth">
-    <img src="https://img.shields.io/twitter/follow/nanashi-eth?style=social" alt="twitter" />
+  <a href="https://x.com/nanashi-eth">
+    <img src="https://img.shields.io/badge/nanashi--eth-000000?style=flat-square&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
-  <a href="https://www.linkedin.com/in/nanashi-eth/">
-    <img src="https://img.shields.io/badge/nanashi--eth-blue?style=flat-square&logo=linkedin&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fnanashi-eth%2F" alt="linkedin" />
+  <a href="https://www.linkedin.com/in/jbenrom/">
+    <img src="https://img.shields.io/badge/jbenrom-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/nanashi-eth">
-    <img src="https://img.shields.io/github/followers/nanashi-eth?label=follow&style=social" alt="github" />
+    <img src="https://img.shields.io/github/followers/nanashi-eth?label=Follow&style=flat-square&logo=github" alt="GitHub followers" />
   </a>
 </p>
 
@@ -20,7 +21,7 @@
   <samp><b>
     - 👨‍💻 Desarrollador de software y especialista en ciberseguridad.<br>
     - 🌱 Mejorando habilidades en programación y seguridad informática.<br>
-    - 📫 Contacto: <a href="mailto:jose98_rbb@hotmail.com">jose98_rbb@hotmail.com</a> | <a href="https://nanashi-eth.github.io/">Mi sitio web</a>
+    - 📫 Contacto: <a href="mailto:josebenrom@gmail.com">josebenrom@gmail.com</a> | <a href="https://nanashi-eth.github.io/">Mi sitio web</a>
   </b></samp>
 </p>
 
@@ -29,7 +30,7 @@
   <samp><b>
     - 👨‍💻 Software developer and cybersecurity specialist.<br>
     - 🌱 Enhancing programming and cybersecurity skills.<br>
-    - 📫 Contact: <a href="mailto:jose98_rbb@hotmail.com">jose98_rbb@hotmail.com</a> | <a href="https://nanashi-eth.github.io/">My website</a>
+    - 📫 Contact: <a href="mailto:josebenrom@gmail.com">josebenrom@gmail.com</a> | <a href="https://nanashi-eth.github.io/">My website</a>
   </b></samp>
 </p><br><br>
 
@@ -46,22 +47,20 @@ nanashi = CSProfile(
     experience={"years": "2+", "current_position": "Junior Developer"},
 )
 ```
-## 
+---
+
 <details>
-<summary><samp><b>Get to Know Me Better </b></samp></summary>
+<summary><samp><b>Get to Know Me Better</b></samp></summary>
 
 <h2>Stats</h2>
 
 <p align="center">
-  <img alt="stats" height=200 src="https://streak-stats.demolab.com?user=nanashi-eth&theme=dracula&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&mode=weekly&background=0D1117" />
-  <img alt="Github Stats" width="91%" src="https://github-readme-stats-beryl-zeta.vercel.app/api?username=nanashi-eth&hide=issues&show_icons=true&theme=dracula&border_radius=15&bg_color=0D1117&hide_border=true&border_radius=0" />
+  <img alt="GitHub Streak" height="200" src="https://streak-stats.demolab.com?user=nanashi-eth&theme=dracula&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&mode=weekly&background=0D1117" />
+  <img alt="GitHub Stats" width="91%" src="https://github-readme-stats-beryl-zeta.vercel.app/api?username=nanashi-eth&hide=issues&show_icons=true&theme=dracula&bg_color=0D1117&hide_border=true&border_radius=0" />
 </p>
 
-<p align ="center">
-  <img alt="Github Trophies" width=91% src="https://trophygithubreadmelang.cybee.dpdns.org/?username=nanashi-eth&theme=oldie&rank=SECRET,SSS,SS,S,AAA,AA,A,B&no-frame=true&no-bg=true&column=4&margin-w=15" />
-  <br>
-  <br>
-  <img  width=80% src="https://stats.dooboo.io/api/github-stats-advanced?login=nanashi-eth" width="550" />
+<p align="center">
+  <img alt="GitHub Trophies" width="91%" src="https://trophygithubreadmelang.cybee.dpdns.org/?username=nanashi-eth&theme=oldie&rank=SECRET,SSS,SS,S,AAA,AA,A,B&no-frame=true&no-bg=true&column=4&margin-w=15" />
 </p>
 
 <br><br>
@@ -100,48 +99,32 @@ nanashi = CSProfile(
     <img alt="VMware" src="https://img.shields.io/badge/VMware-%23607078?style=flat-square&logo=vmware&logoColor=white&labelColor=%23607078" />
   </p>
 
-<p align="center">
-<!--START_SECTION:waka-->
-
-```rust
-From: 01 October 2026 - To: 31 October 2026
-
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-</p>
-
-<br><br>
+<br>
 
 <h2>Beyond the Professional</h2>
 <p align="center">
-<pre align="center">
-    <b>
-      💼 Full stack Dev • Cybersecurity Specialist
-      💻 System programming languages • DevOps
-      ⚽ Soccer • Volleyball • Running • Gym
-      🎮 Music • Games • Anime • Code • Art
-      🐾 Luna & Ana  •  Curro  🦜
-    </b>
-  </pre>
+  <samp><b>
+    💼 Full stack Dev • Cybersecurity Specialist<br>
+    💻 System programming languages • DevOps<br>
+    ⚽ Soccer • Volleyball • Running • Gym<br>
+    🎮 Music • Games • Anime • Code • Art<br>
+    🐾 Luna &amp; Ana • Curro 🦜
+  </b></samp>
 </p>
 
-
-<br><br>
-
+<br>
 
 <p align="center">
-  <img width=50% src="https://github.com/user-attachments/assets/423a343c-2318-4b65-876c-9c42c437d010" />
-  <img width=50% src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=1164472761" />
-<p/>
+  <img width="48%" valign="middle" alt="Illustration" src="https://github.com/user-attachments/assets/423a343c-2318-4b65-876c-9c42c437d010" />
+  <img width="48%" valign="middle" alt="Spotify Recently Played" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=1164472761" />
+</p>
+
+</details>
 
 <br>
 
 <p align="center">
   <samp>
-  Check out my repos ⬇️  
+    Check out my repos ⬇️
   </samp>
 </p>
