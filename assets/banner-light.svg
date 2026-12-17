@@ -1,83 +1,181 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="José Benítez Romero (nanashi-eth) — Software Engineer, DevSecOps &amp; Payments">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="José Benítez Romero (nanashi-eth) — Software Engineer, DevSecOps &amp; Payments">
   <defs>
     <linearGradient id="bg-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#faf8f5" />
-      <stop offset="55%" stop-color="#f4efe7" />
-      <stop offset="100%" stop-color="#ede6db" />
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f6f8fa" />
+      <stop offset="100%" stop-color="#eef4fb" />
     </linearGradient>
-    <radialGradient id="warm-glow-light" cx="82%" cy="30%" r="48%">
-      <stop offset="0%" stop-color="#8c6d46" stop-opacity="0.14" />
-      <stop offset="60%" stop-color="#8c6d46" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#f4efe7" stop-opacity="0" />
+    <radialGradient id="atom-glow-light" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#1a7f37" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
-    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8c6d46" stroke-opacity="0.08" stroke-width="1" />
+    <pattern id="grid-minor-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#0969da" stroke-opacity="0.06" stroke-width="0.75" />
     </pattern>
+    <pattern id="grid-major-light" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#0969da" stroke-opacity="0.13" stroke-width="1" />
+      <path d="M 77.5 0 L 82.5 0 M 0 -2.5 L 0 2.5 M -2.5 0 L 2.5 0 M 0 77.5 L 0 82.5" fill="none" stroke="#0969da" stroke-opacity="0.24" stroke-width="1" />
+    </pattern>
+    <path id="bit-arc-light" d="M -92,-62 A 111,111 0 0,1 92,-62" />
     <clipPath id="card-clip-light">
-      <rect x="0.5" y="0.5" width="1199" height="319" rx="16" />
+      <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="14" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#card-clip-light)">
-    <!-- Base & Atmosphere -->
+    <!-- Base & Blueprint Grid -->
     <rect width="1200" height="320" fill="url(#bg-grad-light)" />
-    <rect width="1200" height="320" fill="url(#grid-light)" />
-    <rect width="1200" height="320" fill="url(#warm-glow-light)" />
+    <rect width="1200" height="320" fill="url(#grid-minor-light)" />
+    <rect width="1200" height="320" fill="url(#grid-major-light)" />
+    <rect width="1200" height="320" fill="url(#atom-glow-light)" />
 
-    <!-- Subtle editorial top accent line -->
-    <line x1="64" y1="48" x2="108" y2="48" stroke="#8c6d46" stroke-width="2" />
+    <!-- Subtle laboratory notebook annotation -->
+    <text x="1160" y="298" text-anchor="end" fill="#656d76" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">
+      SHELLS n=1,2,3 · |0⟩ / |1⟩
+    </text>
 
-    <!-- Right-side geometric Physics + Security orbital motif -->
-    <g transform="translate(995, 160)" fill="none">
-      <circle cx="0" cy="0" r="118" stroke="#8c6d46" stroke-opacity="0.18" stroke-width="1" />
-      <circle cx="0" cy="0" r="82" stroke="#8c6d46" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6" />
-      <ellipse cx="0" cy="0" rx="108" ry="42" transform="rotate(-28)" stroke="#8c6d46" stroke-opacity="0.34" stroke-width="1.1" />
-      <ellipse cx="0" cy="0" rx="108" ry="42" transform="rotate(28)" stroke="#8c6d46" stroke-opacity="0.22" stroke-width="1" />
-      <!-- Minimal center diamond / ledger node -->
-      <polygon points="0,-24 22,0 0,24 -22,0" stroke="#8c6d46" stroke-opacity="0.85" stroke-width="1.4" fill="#f7f4ef" />
-      <circle cx="0" cy="0" r="4" fill="#8c6d46" />
-      <!-- Orbital nodes -->
-      <circle cx="94" cy="-50" r="3.5" fill="#8c6d46" fill-opacity="0.85" />
-      <circle cx="-78" cy="44" r="3" fill="#6f5534" fill-opacity="0.7" />
-      <circle cx="48" cy="68" r="2.5" fill="#8c6d46" fill-opacity="0.55" />
+    <!-- Right-side Quantum-Binary Bohr Atom -->
+    <g transform="translate(990, 160)" fill="none">
+      <!-- Faint laboratory axes -->
+      <line x1="-124" y1="0" x2="124" y2="0" stroke="#0969da" stroke-opacity="0.09" stroke-width="1" />
+      <line x1="0" y1="-124" x2="0" y2="124" stroke="#0969da" stroke-opacity="0.09" stroke-width="1" />
+
+      <!-- Outer calibrated ring & 12 radial ticks (every 30 deg) -->
+      <circle cx="0" cy="0" r="120" stroke="#0969da" stroke-opacity="0.22" stroke-width="1" />
+      <g stroke="#0969da" stroke-opacity="0.34" stroke-width="1">
+        <line x1="116" y1="0" x2="122" y2="0" />
+        <line x1="100.46" y1="58" x2="105.66" y2="61" />
+        <line x1="58" y1="100.46" x2="61" y2="105.66" />
+        <line x1="0" y1="116" x2="0" y2="122" />
+        <line x1="-58" y1="100.46" x2="-61" y2="105.66" />
+        <line x1="-100.46" y1="58" x2="-105.66" y2="61" />
+        <line x1="-116" y1="0" x2="-122" y2="0" />
+        <line x1="-100.46" y1="-58" x2="-105.66" y2="-61" />
+        <line x1="-58" y1="-100.46" x2="-61" y2="-105.66" />
+        <line x1="0" y1="-116" x2="0" y2="-122" />
+        <line x1="58" y1="-100.46" x2="61" y2="-105.66" />
+        <line x1="100.46" y1="-58" x2="105.66" y2="-61" />
+      </g>
+
+      <!-- ASCII binary arc for JB (01001010 · 01000010) -->
+      <text fill="#0969da" fill-opacity="0.52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="2.2">
+        <textPath href="#bit-arc-light" xlink:href="#bit-arc-light" startOffset="50%" text-anchor="middle">01001010 · 01000010</textPath>
+      </text>
+
+      <!-- 3 concentric Bohr shells (n=1, 2, 3) -->
+      <circle cx="0" cy="0" r="46" stroke="#0969da" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="3 4" />
+      <circle cx="0" cy="0" r="76" stroke="#0969da" stroke-opacity="0.24" stroke-width="1" />
+      <circle cx="0" cy="0" r="104" stroke="#0969da" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="5 5" />
+
+      <g fill="#0969da" fill-opacity="0.50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5">
+        <text x="48" y="11">n1</text>
+        <text x="78" y="11">n2</text>
+        <text x="106" y="11">n3</text>
+      </g>
+
+      <!-- Tilted quantum elliptical orbitals -->
+      <ellipse cx="0" cy="0" rx="114" ry="42" transform="rotate(-28)" stroke="#0969da" stroke-opacity="0.45" stroke-width="1.25" />
+      <ellipse cx="0" cy="0" rx="114" ry="42" transform="rotate(28)" stroke="#1a7f37" stroke-opacity="0.38" stroke-width="1.15" />
+
+      <!-- Subtle Data Science / Graph edges connecting active electrons -->
+      <g stroke="#0969da" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="2 3">
+        <line x1="100.7" y1="-53.5" x2="-28.5" y2="-70.5" />
+        <line x1="-28.5" y1="-70.5" x2="-102.3" y2="-42.1" />
+        <line x1="100.7" y1="-53.5" x2="35.7" y2="67.1" />
+        <line x1="35.7" y1="67.1" x2="-102.3" y2="42.1" />
+      </g>
+
+      <!-- Hexagonal cryptographic / code core -->
+      <polygon points="0,-24 20.8,-12 20.8,12 0,24 -20.8,12 -20.8,-12" fill="#ffffff" stroke="#0969da" stroke-width="1.6" />
+      <polygon points="0,-16 13.9,-8 13.9,8 0,16 -13.9,8 -13.9,-8" fill="none" stroke="#1a7f37" stroke-opacity="0.58" stroke-width="1" />
+      <text x="-9.5" y="0" text-anchor="middle" dominant-baseline="central" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">{</text>
+      <text x="9.5" y="0" text-anchor="middle" dominant-baseline="central" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">}</text>
+      <circle cx="0" cy="0" r="7" fill="#1a7f37" fill-opacity="0.18" />
+      <circle cx="0" cy="0" r="3.4" fill="#1a7f37" />
+
+      <!-- Micro-particles on n=1 shell -->
+      <circle cx="-32.5" cy="32.5" r="2.5" fill="#0969da" fill-opacity="0.72" />
+      <circle cx="39.8" cy="-23.0" r="2.5" fill="#1a7f37" fill-opacity="0.78" />
+
+      <!-- 6 Encapsulated binary electrons -->
+      <!-- 1 active (green) on -28 deg ellipse -->
+      <g transform="translate(100.7, -53.5)">
+        <circle cx="0" cy="0" r="15.5" fill="#1a7f37" fill-opacity="0.14" />
+        <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5" />
+        <text x="0" y="0.5" text-anchor="middle" dominant-baseline="central" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">1</text>
+      </g>
+
+      <!-- 0 base (blue) on -28 deg ellipse -->
+      <g transform="translate(-102.3, 42.1)">
+        <circle cx="0" cy="0" r="10" fill="#ffffff" stroke="#0969da" stroke-opacity="0.88" stroke-width="1.3" />
+        <text x="0" y="0.5" text-anchor="middle" dominant-baseline="central" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">0</text>
+      </g>
+
+      <!-- 1 active (blue) on +28 deg ellipse -->
+      <g transform="translate(-102.3, -42.1)">
+        <circle cx="0" cy="0" r="15.5" fill="#0969da" fill-opacity="0.14" />
+        <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#0969da" stroke-width="1.5" />
+        <text x="0" y="0.5" text-anchor="middle" dominant-baseline="central" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">1</text>
+      </g>
+
+      <!-- 0 base (soft green) on +28 deg ellipse -->
+      <g transform="translate(102.3, 42.1)">
+        <circle cx="0" cy="0" r="10" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.72" stroke-width="1.3" />
+        <text x="0" y="0.5" text-anchor="middle" dominant-baseline="central" fill="#1a7f37" fill-opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">0</text>
+      </g>
+
+      <!-- 1 active (green) on n=2 shell -->
+      <g transform="translate(35.7, 67.1)">
+        <circle cx="0" cy="0" r="14.5" fill="#1a7f37" fill-opacity="0.13" />
+        <circle cx="0" cy="0" r="10.5" fill="#ffffff" stroke="#1a7f37" stroke-width="1.4" />
+        <text x="0" y="0.5" text-anchor="middle" dominant-baseline="central" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">1</text>
+      </g>
+
+      <!-- 0 base (blue) on n=2 shell -->
+      <g transform="translate(-28.5, -70.5)">
+        <circle cx="0" cy="0" r="9.5" fill="#ffffff" stroke="#0969da" stroke-opacity="0.82" stroke-width="1.25" />
+        <text x="0" y="0.5" text-anchor="middle" dominant-baseline="central" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">0</text>
+      </g>
     </g>
 
-    <!-- Eyebrow -->
-    <text x="122" y="53" fill="#8c6d46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.4">
+    <!-- Editorial top accent bar & Eyebrow -->
+    <line x1="56" y1="44" x2="92" y2="44" stroke="#1a7f37" stroke-width="2.2" />
+    <text x="104" y="48" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.2">
       SOFTWARE ENGINEER · DEVSECOPS · PAYMENTS &amp; POS
     </text>
 
-    <!-- Main Editorial Display Title -->
-    <text x="64" y="138" fill="#181614" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="-0.6">
+    <!-- Main Display Title -->
+    <text x="56" y="128" fill="#1f2328" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-0.6">
       José Benítez Romero
     </text>
 
-    <!-- Handle -->
-    <text x="64" y="172" fill="#6e655b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" letter-spacing="0.8">
+    <!-- Handle & Location -->
+    <text x="56" y="164" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" letter-spacing="0.6">
       @nanashi-eth  ·  Seville, Spain (EU / UK remote)
     </text>
 
     <!-- Subtitle -->
-    <text x="64" y="214" fill="#464039" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400">
+    <text x="56" y="204" fill="#32383f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
       Building secure transactional architectures, payment gateways &amp; AI-First workflows.
     </text>
 
-    <!-- Hairline pills -->
-    <g transform="translate(64, 246)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500">
-      <rect x="0" y="0" width="188" height="32" rx="16" fill="#ece5da" stroke="#8c6d46" stroke-opacity="0.38" />
-      <text x="94" y="20" text-anchor="middle" fill="#4e3b23">Java 21 · Spring Boot</text>
+    <!-- Hairline Blueprint Pills -->
+    <g transform="translate(56, 238)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">
+      <rect x="0" y="0" width="182" height="30" rx="15" fill="#ffffff" stroke="#0969da" stroke-opacity="0.28" />
+      <text x="91" y="19" text-anchor="middle" fill="#24292f">Java 21 · Spring Boot</text>
 
-      <rect x="202" y="0" width="166" height="32" rx="16" fill="#ece5da" stroke="#8c6d46" stroke-opacity="0.38" />
-      <text x="285" y="20" text-anchor="middle" fill="#4e3b23">SSDLC · Security</text>
+      <rect x="194" y="0" width="162" height="30" rx="15" fill="#ffffff" stroke="#0969da" stroke-opacity="0.28" />
+      <text x="275" y="19" text-anchor="middle" fill="#24292f">SSDLC · Security</text>
 
-      <rect x="382" y="0" width="186" height="32" rx="16" fill="#ece5da" stroke="#8c6d46" stroke-opacity="0.38" />
-      <text x="475" y="20" text-anchor="middle" fill="#4e3b23">Docker · Cloudflare</text>
+      <rect x="368" y="0" width="182" height="30" rx="15" fill="#ffffff" stroke="#0969da" stroke-opacity="0.28" />
+      <text x="459" y="19" text-anchor="middle" fill="#24292f">Docker · Cloudflare</text>
 
-      <rect x="582" y="0" width="176" height="32" rx="16" fill="#ece5da" stroke="#8c6d46" stroke-opacity="0.38" />
-      <text x="670" y="20" text-anchor="middle" fill="#4e3b23">Physics · B2/C1 EN</text>
+      <rect x="562" y="0" width="170" height="30" rx="15" fill="#ffffff" stroke="#0969da" stroke-opacity="0.28" />
+      <text x="647" y="19" text-anchor="middle" fill="#24292f">Physics · B2/C1 EN</text>
     </g>
   </g>
 
-  <!-- Crisp outer border -->
-  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="16" fill="none" stroke="#8c6d46" stroke-opacity="0.28" stroke-width="1.5" />
+  <!-- Crisp GitHub-native outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.5" />
 </svg>

@@ -10,13 +10,13 @@
 
 <p align="center">
   <a href="https://nanashi-eth.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-nanashi--eth.github.io-1a1816?style=flat-square&logo=googlechrome&logoColor=d8c3a5&labelColor=121110" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-nanashi--eth.github.io-0d1117?style=flat-square&logo=googlechrome&logoColor=58a6ff&labelColor=161b22" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jbenrom/">
     <img src="https://img.shields.io/badge/LinkedIn-in%2Fjbenrom-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:josebenrom@gmail.com">
-    <img src="https://img.shields.io/badge/Email-josebenrom%40gmail.com-8c6d46?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-josebenrom%40gmail.com-238636?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://x.com/nanashi-eth">
     <img src="https://img.shields.io/badge/X-nanashi--eth-000000?style=flat-square&logo=x&logoColor=white" alt="X (Twitter)" />
